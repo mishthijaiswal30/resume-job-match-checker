@@ -1,0 +1,277 @@
+[
+  {
+    "name": "javascript",
+    "category": "language",
+    "aliases": ["js", "es6", "es2015", "ecmascript"]
+  },
+  {
+    "name": "typescript",
+    "category": "language",
+    "aliases": ["ts"]
+  },
+  {
+    "name": "python",
+    "category": "language",
+    "aliases": ["py"]
+  },
+  {
+    "name": "java",
+    "category": "language",
+    "aliases": []
+  },
+  {
+    "name": "c++",
+    "category": "language",
+    "aliases": ["cpp"]
+  },
+  {
+    "name": "c#",
+    "category": "language",
+    "aliases": ["csharp", "c-sharp"]
+  },
+  {
+    "name": "c",
+    "category": "language",
+    "aliases": []
+  },
+  {
+    "name": "go",
+    "category": "language",
+    "aliases": ["golang"]
+  },
+  {
+    "name": "rust",
+    "category": "language",
+    "aliases": []
+  },
+  {
+    "name": "sql",
+    "category": "database",
+    "aliases": []
+  },
+  {
+    "name": "html",
+    "category": "frontend",
+    "aliases": ["html5"]
+  },
+  {
+    "name": "css",
+    "category": "frontend",
+    "aliases": ["css3"]
+  },
+  {
+    "name": "tailwind css",
+    "category": "frontend",
+    "aliases": ["tailwind", "tailwindcss"]
+  },
+  {
+    "name": "react",
+    "category": "framework",
+    "aliases": ["reactjs", "react.js"]
+  },
+  {
+    "name": "react native",
+    "category": "framework",
+    "aliases": ["react-native"]
+  },
+  {
+    "name": "next.js",
+    "category": "framework",
+    "aliases": ["nextjs"]
+  },
+  {
+    "name": "angular",
+    "category": "framework",
+    "aliases": ["angularjs"]
+  },
+  {
+    "name": "vue",
+    "category": "framework",
+    "aliases": ["vuejs", "vue.js"]
+  },
+  {
+    "name": "node",
+    "category": "runtime",
+    "aliases": ["nodejs", "node.js"]
+  },
+  {
+    "name": "express",
+    "category": "framework",
+    "aliases": ["expressjs", "express.js"]
+  },
+  {
+    "name": ".net",
+    "category": "framework",
+    "aliases": ["dotnet"]
+  },
+  {
+    "name": ".net core",
+    "category": "framework",
+    "aliases": ["dotnet core"]
+  },
+  {
+    "name": "asp.net",
+    "category": "framework",
+    "aliases": ["aspnet", "asp.net core"]
+  },
+  {
+    "name": "spring boot",
+    "category": "framework",
+    "aliases": ["springboot"]
+  },
+  {
+    "name": "django",
+    "category": "framework",
+    "aliases": []
+  },
+  {
+    "name": "flask",
+    "category": "framework",
+    "aliases": []
+  },
+  {
+    "name": "fastapi",
+    "category": "framework",
+    "aliases": []
+  },
+  {
+    "name": "mongodb",
+    "category": "database",
+    "aliases": ["mongo"]
+  },
+  {
+    "name": "mongoose",
+    "category": "database",
+    "aliases": []
+  },
+  {
+    "name": "postgresql",
+    "category": "database",
+    "aliases": ["postgres", "psql"]
+  },
+  {
+    "name": "mysql",
+    "category": "database",
+    "aliases": []
+  },
+  {
+    "name": "redis",
+    "category": "database",
+    "aliases": []
+  },
+  {
+    "name": "elasticsearch",
+    "category": "database",
+    "aliases": []
+  },
+  {
+    "name": "aws",
+    "category": "cloud",
+    "aliases": ["amazon web services"]
+  },
+  {
+    "name": "azure",
+    "category": "cloud",
+    "aliases": ["microsoft azure"]
+  },
+  {
+    "name": "gcp",
+    "category": "cloud",
+    "aliases": ["google cloud", "google cloud platform"]
+  },
+  {
+    "name": "docker",
+    "category": "devops",
+    "aliases": []
+  },
+  {
+    "name": "kubernetes",
+    "category": "devops",
+    "aliases": ["k8s"]
+  },
+  {
+    "name": "ci/cd",
+    "category": "devops",
+    "aliases": ["cicd", "continuous integration", "continuous deployment"]
+  },
+  {
+    "name": "terraform",
+    "category": "devops",
+    "aliases": []
+  },
+  {
+    "name": "linux",
+    "category": "devops",
+    "aliases": []
+  },
+  {
+    "name": "git",
+    "category": "tool",
+    "aliases": ["github", "gitlab"]
+  },
+  {
+    "name": "rest api",
+    "category": "architecture",
+    "aliases": ["restful api", "rest apis", "restful apis", "rest"]
+  },
+  {
+    "name": "graphql",
+    "category": "architecture",
+    "aliases": []
+  },
+  {
+    "name": "microservices",
+    "category": "architecture",
+    "aliases": ["microservice architecture"]
+  },
+  {
+    "name": "system design",
+    "category": "architecture",
+    "aliases": []
+  },
+  {
+    "name": "jest",
+    "category": "testing",
+    "aliases": []
+  },
+  {
+    "name": "mocha",
+    "category": "testing",
+    "aliases": []
+  },
+  {
+    "name": "cypress",
+    "category": "testing",
+    "aliases": []
+  },
+  {
+    "name": "playwright",
+    "category": "testing",
+    "aliases": []
+  },
+  {
+    "name": "unit testing",
+    "category": "testing",
+    "aliases": ["unit tests"]
+  },
+  {
+    "name": "machine learning",
+    "category": "ai",
+    "aliases": ["ml"]
+  },
+  {
+    "name": "data structures",
+    "category": "fundamentals",
+    "aliases": ["data structures and algorithms", "dsa"]
+  },
+  {
+    "name": "agile",
+    "category": "methodology",
+    "aliases": ["scrum"]
+  },
+  {
+    "name": "jira",
+    "category": "tool",
+    "aliases": []
+  }
+]
