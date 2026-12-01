@@ -1,0 +1,1082 @@
+[
+  {
+    "canonical": "javascript",
+    "aliases": ["js", "ecmascript", "vanilla js", "vanilla javascript"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "typescript",
+    "aliases": ["ts", "type script"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "python",
+    "aliases": ["py", "python programming"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "java",
+    "aliases": ["core java", "java se", "java ee", "jdk", "jvm"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "c++",
+    "aliases": ["cpp", "cplusplus", "c plus plus"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "c#",
+    "aliases": ["csharp", "c sharp", "c-sharp"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "c",
+    "aliases": ["c programming", "ansi c", "c lang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "go",
+    "aliases": ["golang", "go lang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "rust",
+    "aliases": ["rust lang", "rustlang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "ruby",
+    "aliases": ["ruby lang", "mri ruby"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "php",
+    "aliases": ["php scripting", "hypertext preprocessor"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "swift",
+    "aliases": ["swift lang", "apple swift"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "kotlin",
+    "aliases": ["kotlin lang", "kotlin jvm"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "scala",
+    "aliases": ["scala lang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "dart",
+    "aliases": ["dart lang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "sql",
+    "aliases": ["structured query language", "ansi sql", "t-sql", "tsql", "pl/sql", "plsql"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "html",
+    "aliases": ["hypertext markup language", "semantic html"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "css",
+    "aliases": ["cascading style sheets", "css modules", "flexbox", "css grid"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "bash",
+    "aliases": ["shell scripting", "shell", "bourne again shell", "sh", "zsh"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "powershell",
+    "aliases": ["pwsh", "windows powershell", "ps scripting"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "r",
+    "aliases": ["r programming", "r lang", "rstudio"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "objective-c",
+    "aliases": ["objc", "obj-c", "objective c"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "elixir",
+    "aliases": ["elixir lang"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "perl",
+    "aliases": ["perl scripting"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "matlab",
+    "aliases": ["mathworks matlab"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "lua",
+    "aliases": ["lua scripting", "luajit"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "groovy",
+    "aliases": ["apache groovy"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "solidity",
+    "aliases": ["ethereum solidity", "smart contracts solidity"],
+    "category": "language",
+    "weight": 3
+  },
+  {
+    "canonical": "react",
+    "aliases": ["reactjs", "react.js", "react js"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "angular",
+    "aliases": ["angularjs", "angular.js", "angular js"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "vue.js",
+    "aliases": ["vue", "vuejs", "vue.js", "vue js"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "svelte",
+    "aliases": ["sveltejs", "svelte.js", "sveltekit"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "next.js",
+    "aliases": ["nextjs", "next.js", "next js"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "nuxt.js",
+    "aliases": ["nuxtjs", "nuxt.js", "nuxt js", "nuxt"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "remix",
+    "aliases": ["remix.run", "remix js", "remixjs"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "astro",
+    "aliases": ["astrojs", "astro.js", "astro build"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "gatsby",
+    "aliases": ["gatsbyjs", "gatsby.js"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "react native",
+    "aliases": ["react-native", "rn", "expo"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "flutter",
+    "aliases": ["flutter sdk", "google flutter"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "tailwind css",
+    "aliases": ["tailwind", "tailwindcss", "tailwind-css"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "bootstrap",
+    "aliases": ["twitter bootstrap", "bootstrap css", "react-bootstrap"],
+    "category": "frontend",
+    "weight": 3
+  },
+  {
+    "canonical": "jquery",
+    "aliases": ["jquery ui", "j-query"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "redux",
+    "aliases": ["redux toolkit", "rtk", "react-redux", "react redux"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "zustand",
+    "aliases": ["zustand state"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "mobx",
+    "aliases": ["mobx-react", "mobx state tree"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "tanstack query",
+    "aliases": ["react query", "react-query", "tanstack-query"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "material ui",
+    "aliases": ["mui", "material-ui", "mat-ui"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "chakra ui",
+    "aliases": ["chakra-ui", "chakraui"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "ant design",
+    "aliases": ["antd", "ant-design"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "sass",
+    "aliases": ["scss", "syntactically awesome style sheets", "node-sass"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "styled-components",
+    "aliases": ["styled components", "css-in-js", "emotion css"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "three.js",
+    "aliases": ["threejs", "three.js", "webgl"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "d3.js",
+    "aliases": ["d3", "d3js", "d3.js"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "web accessibility",
+    "aliases": ["a11y", "wcag", "aria", "accessibility"],
+    "category": "frontend",
+    "weight": 2
+  },
+  {
+    "canonical": "node.js",
+    "aliases": ["nodejs", "node.js", "node js", "node"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "express.js",
+    "aliases": ["express", "expressjs", "express.js", "express js"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "nestjs",
+    "aliases": ["nest.js", "nest js", "nest"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "fastify",
+    "aliases": ["fastify.js", "fastifyjs"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "django",
+    "aliases": ["django rest framework", "drf", "python django"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "flask",
+    "aliases": ["python flask", "flask api"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "fastapi",
+    "aliases": ["fast api", "python fastapi"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "spring boot",
+    "aliases": ["springboot", "spring-boot"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "spring framework",
+    "aliases": ["spring", "spring mvc", "spring cloud", "spring security"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": ".net",
+    "aliases": [".net", "dotnet", "dot net", ".net core", "dotnet core"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "asp.net",
+    "aliases": ["aspnet", "asp.net core", "asp net", "asp.net mvc"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "ruby on rails",
+    "aliases": ["rails", "ror", "ruby rails"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "laravel",
+    "aliases": ["php laravel", "lumen"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "symfony",
+    "aliases": ["php symfony"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "gin",
+    "aliases": ["gin-gonic", "gin framework", "go gin"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "phoenix",
+    "aliases": ["phoenix framework", "elixir phoenix"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "koa",
+    "aliases": ["koa.js", "koajs"],
+    "category": "backend",
+    "weight": 3
+  },
+  {
+    "canonical": "rest api",
+    "aliases": ["rest", "restful", "restful api", "rest apis", "restful apis", "restful web services"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "graphql",
+    "aliases": ["graph ql", "apollo graphql", "apollo server", "apollo client", "relay"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "grpc",
+    "aliases": ["g-rpc", "google rpc", "protobuf", "protocol buffers"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "websockets",
+    "aliases": ["websocket", "ws", "wss", "socket.io", "socketio"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "microservices",
+    "aliases": ["microservice", "microservice architecture", "microservices architecture"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "apache kafka",
+    "aliases": ["kafka", "kafka streams", "confluent kafka"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "rabbitmq",
+    "aliases": ["rabbit mq", "amqp"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "celery",
+    "aliases": ["python celery", "celery worker"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "oauth",
+    "aliases": ["openid connect", "oidc", "sso", "single sign-on", "saml"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "jwt",
+    "aliases": ["json web token", "json web tokens", "bearer token"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "trpc",
+    "aliases": ["t-rpc", "typescript rpc"],
+    "category": "backend",
+    "weight": 2
+  },
+  {
+    "canonical": "mongodb",
+    "aliases": ["mongo", "mongo db", "mongodb atlas"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "postgresql",
+    "aliases": ["postgres", "psql", "pg", "postgre sql"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "mysql",
+    "aliases": ["my sql", "mysql server"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "mariadb",
+    "aliases": ["maria db"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "sqlite",
+    "aliases": ["sqlite db"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "microsoft sql server",
+    "aliases": ["mssql", "ms sql", "sql server", "ms sql server"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "oracle database",
+    "aliases": ["oracle db", "oracle sql", "oracle rdbms"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "redis",
+    "aliases": ["redis cache", "redis db", "elasticache redis"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "memcached",
+    "aliases": ["memcache"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "apache cassandra",
+    "aliases": ["cassandra", "cassandra db"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "dynamodb",
+    "aliases": ["aws dynamodb", "amazon dynamodb", "dynamo db"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "elasticsearch",
+    "aliases": ["elastic search", "opensearch", "elastic"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "firestore",
+    "aliases": ["cloud firestore", "firebase firestore"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "neo4j",
+    "aliases": ["neo4j graph", "cypher"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "influxdb",
+    "aliases": ["influx db", "influx"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "cockroachdb",
+    "aliases": ["cockroach db", "crdb"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "snowflake",
+    "aliases": ["snowflake db", "snowflake data warehouse"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "bigquery",
+    "aliases": ["google bigquery", "gcp bigquery", "big query"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "supabase",
+    "aliases": ["supabase db"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "mongoose",
+    "aliases": ["mongoose odm", "mongoosejs", "mongoose.js"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "prisma",
+    "aliases": ["prisma orm", "prisma client"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "sequelize",
+    "aliases": ["sequelize orm", "sequelizejs"],
+    "category": "database",
+    "weight": 2
+  },
+  {
+    "canonical": "aws",
+    "aliases": ["amazon web services", "amazon aws"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws ec2",
+    "aliases": ["ec2", "amazon ec2", "elastic compute cloud"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws s3",
+    "aliases": ["s3", "amazon s3", "simple storage service"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws lambda",
+    "aliases": ["lambda", "amazon lambda"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws rds",
+    "aliases": ["rds", "amazon rds", "relational database service"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws ecs",
+    "aliases": ["ecs", "amazon ecs", "elastic container service", "aws fargate", "fargate"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws eks",
+    "aliases": ["eks", "amazon eks", "elastic kubernetes service"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws sqs",
+    "aliases": ["sqs", "amazon sqs", "simple queue service", "aws sns", "sns"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws cloudformation",
+    "aliases": ["cloudformation", "cfn", "aws cdk"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws cloudwatch",
+    "aliases": ["cloudwatch", "amazon cloudwatch"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "aws iam",
+    "aliases": ["iam", "identity and access management"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "microsoft azure",
+    "aliases": ["azure", "ms azure", "azure cloud"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "azure functions",
+    "aliases": ["azure function", "azure serverless"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "azure kubernetes service",
+    "aliases": ["aks", "azure aks"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "google cloud platform",
+    "aliases": ["gcp", "google cloud"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "google kubernetes engine",
+    "aliases": ["gke", "gcp gke"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "google cloud run",
+    "aliases": ["cloud run", "gcp cloud run", "google cloud functions", "cloud functions"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "firebase",
+    "aliases": ["google firebase", "firebase auth", "firebase hosting"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "cloudflare",
+    "aliases": ["cloudflare workers", "cloudflare pages", "cf workers"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "vercel",
+    "aliases": ["vercel hosting", "vercel edge"],
+    "category": "cloud",
+    "weight": 2
+  },
+  {
+    "canonical": "docker",
+    "aliases": ["docker engine", "docker container", "docker containers", "dockerfile"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "docker compose",
+    "aliases": ["docker-compose", "compose"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "kubernetes",
+    "aliases": ["k8s", "kube", "kubectl"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "helm",
+    "aliases": ["helm charts", "helm chart"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "terraform",
+    "aliases": ["hashicorp terraform", "terraform modules", "hcl"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "ansible",
+    "aliases": ["ansible playbook", "ansible playbooks", "red hat ansible"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "jenkins",
+    "aliases": ["jenkinsfile", "jenkins ci", "jenkins pipeline"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "github actions",
+    "aliases": ["gh actions", "github ci", "github workflows"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "gitlab ci",
+    "aliases": ["gitlab ci/cd", "gitlab-ci", "gitlab pipelines"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "circleci",
+    "aliases": ["circle ci", "circle-ci"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "argo cd",
+    "aliases": ["argocd", "argo-cd", "gitops"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "azure devops",
+    "aliases": ["ado", "azure pipelines", "azure boards"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "ci/cd",
+    "aliases": ["cicd", "ci-cd", "continuous integration", "continuous deployment", "continuous delivery"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "prometheus",
+    "aliases": ["promql", "prometheus monitoring"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "grafana",
+    "aliases": ["grafana dashboards", "grafana loki"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "datadog",
+    "aliases": ["data dog", "datadog apm"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "elk stack",
+    "aliases": ["elk", "logstash", "kibana", "elastic stack"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "nginx",
+    "aliases": ["nginx proxy", "nginx reverse proxy"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "linux",
+    "aliases": ["ubuntu", "centos", "debian", "rhel", "unix", "gnu/linux"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "infrastructure as code",
+    "aliases": ["iac", "pulumi", "infra as code"],
+    "category": "devops",
+    "weight": 2
+  },
+  {
+    "canonical": "git",
+    "aliases": ["git cli", "git version control", "version control", "vcs"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "github",
+    "aliases": ["git hub", "github enterprise"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "gitlab",
+    "aliases": ["git lab"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "bitbucket",
+    "aliases": ["atlassian bitbucket"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "jest",
+    "aliases": ["jestjs", "jest.js", "jest testing"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "mocha",
+    "aliases": ["mochajs", "mocha.js", "chai"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "vitest",
+    "aliases": ["vitest testing"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "cypress",
+    "aliases": ["cypress.io", "cypress e2e"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "playwright",
+    "aliases": ["microsoft playwright", "playwright testing"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "selenium",
+    "aliases": ["selenium webdriver", "selenium grid"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "junit",
+    "aliases": ["junit testing"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "pytest",
+    "aliases": ["py.test", "python pytest"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "react testing library",
+    "aliases": ["rtl", "testing library", "testing-library"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "postman",
+    "aliases": ["postman api", "newman"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "swagger",
+    "aliases": ["openapi", "open api", "swagger ui"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "webpack",
+    "aliases": ["webpack bundler"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "vite",
+    "aliases": ["vitejs", "vite.js"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "eslint",
+    "aliases": ["es lint", "prettier"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "storybook",
+    "aliases": ["storybookjs", "storybook.js"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "jira",
+    "aliases": ["atlassian jira", "jira software"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "figma",
+    "aliases": ["figma design", "figma prototyping"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "vs code",
+    "aliases": ["vscode", "visual studio code"],
+    "category": "tool",
+    "weight": 1
+  },
+  {
+    "canonical": "communication",
+    "aliases": ["verbal communication", "written communication", "interpersonal communication", "effective communication"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "leadership",
+    "aliases": ["team leadership", "tech lead", "technical leadership", "people leadership"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "teamwork",
+    "aliases": ["collaboration", "team player", "team collaboration", "cross-functional collaboration"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "problem solving",
+    "aliases": ["problem-solving", "troubleshooting", "analytical problem solving"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "critical thinking",
+    "aliases": ["analytical thinking", "analytical skills", "logical thinking"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "time management",
+    "aliases": ["prioritization", "multitasking", "deadline management"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "adaptability",
+    "aliases": ["flexibility", "fast learner", "quick learner", "continuous learning"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "agile",
+    "aliases": ["agile methodology", "agile development", "agile methodologies", "agile practices"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "scrum",
+    "aliases": ["scrum master", "sprint planning", "scrum framework", "kanban"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "project management",
+    "aliases": ["program management", "delivery management", "project planning"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "mentoring",
+    "aliases": ["coaching", "mentorship", "onboarding"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "technical writing",
+    "aliases": ["documentation", "technical documentation", "rfc writing"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "code review",
+    "aliases": ["code reviews", "peer review", "pull request review", "pr review"],
+    "category": "soft",
+    "weight": 1
+  },
+  {
+    "canonical": "stakeholder management",
+    "aliases": ["client communication", "client management", "expectation management"],
+    "category": "soft",
+    "weight": 1
+  }
+]
